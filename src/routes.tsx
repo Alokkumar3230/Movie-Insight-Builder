@@ -1,4 +1,4 @@
-import SamplePage from './pages/SamplePage';
+import MovieSearchPage from './pages/MovieSearchPage';
 import type { ReactNode } from 'react';
 
 interface RouteConfig {
@@ -10,9 +10,9 @@ interface RouteConfig {
 
 const routes: RouteConfig[] = [
   {
-    name: 'Sample Page',
+    name: 'Movie Search',
     path: '/',
-    element: <SamplePage />
+    element: <MovieSearchPage />
   }
 ];
 
